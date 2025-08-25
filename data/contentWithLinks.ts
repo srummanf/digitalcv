@@ -122,6 +122,14 @@ export const projectData: ContentWithLinks[] = [
       },
       {
         date: "2025",
+        title: "DSA Atlas",
+        url: "https://github.com/srummanf/Data-Structures-And-Algorithms_SQL-DA-DS_Interview-Practice/",
+        subTitle: "HTML · TailwindCSS · JavaScript · Netlify",
+        description:
+          "/li Comprehensive DSA resources with company tags. ",
+      },
+       {
+        date: "2025",
         title: "poietes",
         url: "https://github.com/srummanf/poietes",
         subTitle: "Next.js · TailwindCSS · Vercel",
