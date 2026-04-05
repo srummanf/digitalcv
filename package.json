@@ -12,7 +12,7 @@
     "@wits/next-themes": "^0.2.16",
     "framer-motion": "^12.23.9",
     "lucide-react": "^0.525.0",
-    "next": "15.4.4",
+    "next": "15.4.10",
     "next-themes": "^0.4.6",
     "postcss": "^8.5.6",
     "react": "19.1.0",
